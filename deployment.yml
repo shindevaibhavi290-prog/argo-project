@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: petcare-frontend
-          image: shindevaibhavi11/petcare-frontend:latest
+          image: shindevaibhavi11/petcare-frontend:v3
+          imagePullPolicy: Always
           ports:
             - containerPort: 80
-
